@@ -66,107 +66,107 @@
   {
    "field": "Diplomacy",
    "n": 23,
-   "region": "South Asia",
-   "source": "Jagran",
-   "text": "India and Angola sign seven MoUs after joint talks"
+   "region": "Southeast Asia",
+   "source": "LNA",
+   "text": "Anwar: Malaysia ready to retake airspace from Singapore"
+  },
+  {
+   "field": "Finance",
+   "n": 24,
+   "region": "World",
+   "source": "LNA",
+   "text": "World Bank seeks $100bn more for poorest nations"
+  },
+  {
+   "field": "Finance",
+   "n": 25,
+   "region": "Europe",
+   "source": "WEF",
+   "text": "Lagarde offered World Economic Forum chair from 2027"
+  },
+  {
+   "field": "Security",
+   "n": 26,
+   "region": "Europe",
+   "source": "Reuters",
+   "text": "MI6 chief: AI could speed chemical and biological weapons"
+  },
+  {
+   "field": "Space",
+   "n": 27,
+   "region": "East Asia",
+   "source": "CNSA",
+   "text": "China's Tianwen-2 probe collects asteroid samples"
+  },
+  {
+   "field": "Health",
+   "n": 28,
+   "region": "Southern Africa",
+   "source": "Global Fund",
+   "text": "Generic HIV jab lenacapavir reaches Zambia"
+  },
+  {
+   "field": "Markets",
+   "n": 29,
+   "region": "North America",
+   "source": "WSJ",
+   "text": "Nvidia delays filing over control lapses"
   },
   {
    "field": "Trade",
-   "n": 24,
-   "region": "Southeast Asia",
-   "source": "Jagran",
-   "text": "Indonesia pitches $194bn pipeline at New Asia Forum"
-  },
-  {
-   "field": "Governance",
-   "n": 25,
-   "region": "South Asia",
-   "source": "Jagran",
-   "text": "India ranks 52nd in a new governance index"
-  },
-  {
-   "field": "Civil service",
-   "n": 26,
-   "region": "South Asia",
-   "source": "Jagran",
-   "text": "UP Police SI registrations open for 1,668 posts"
-  },
-  {
-   "field": "Education",
-   "n": 27,
-   "region": "South Asia",
-   "source": "Jagran",
-   "text": "Education Ministry launches Exam Prep Karo portal"
-  },
-  {
-   "field": "Shooting",
-   "n": 28,
-   "region": "South Asia",
-   "source": "Jagran",
-   "text": "Akhil Sheoran wins National Shooting C'ship gold in Pune"
-  },
-  {
-   "field": "Aviation",
-   "n": 29,
-   "region": "South Asia",
-   "source": "New Kerala",
-   "text": "SpiceJet halts scheduled flights till Dec 10"
-  },
-  {
-   "field": "Economy",
    "n": 30,
-   "region": "South Asia",
-   "source": "New Kerala",
-   "text": "India's forex reserves hit $699.39bn, up $13.16bn on year"
+   "region": "North America",
+   "source": "Reuters",
+   "text": "Trump warns of 300% tariffs for firms not building in US"
   },
   {
    "field": "Markets",
    "n": 31,
-   "region": "South Asia",
-   "source": "New Kerala",
-   "text": "SBI Research sees the rupee firming below Rs 92 per dollar"
+   "region": "North America",
+   "source": "NYSE",
+   "text": "US stocks to trade 23 hours a day from tonight"
   },
   {
-   "field": "Banking",
+   "field": "Conflict",
    "n": 32,
-   "region": "South Asia",
-   "source": "New Kerala",
-   "text": "BofA sees RBI's terminal repo rate at 6.5% by April 2027"
+   "region": "Middle East",
+   "source": "Reuters",
+   "text": "Houthis say they hit sites on Saudi Farasan Island"
   },
   {
-   "field": "Economy",
+   "field": "Justice",
    "n": 33,
-   "region": "South Asia",
-   "source": "New Kerala",
-   "text": "RBI survey: rural consumer confidence rises to 114.8"
+   "region": "Europe",
+   "source": "ANP",
+   "text": "Netherlands jails Syrian 12 years over ISIS role"
   },
   {
-   "field": "Shooting",
+   "field": "Politics",
    "n": 34,
-   "region": "South Asia",
-   "source": "New Kerala",
-   "text": "Suruchi Inder Singh takes bronze in 10m air pistol, ISSF final"
+   "region": "Europe",
+   "source": "RFE/RL",
+   "text": "Belarus plans amnesty for women prisoners"
   },
   {
-   "field": "Cricket",
+   "field": "Politics",
    "n": 35,
-   "region": "Southern Africa",
-   "source": "New Kerala",
-   "text": "Stubbs hits 136, a Proteas record for a No. 6 in ODIs"
+   "region": "East Africa",
+   "source": "AP",
+   "text": "Abiy set to become head of state in Ethiopia"
   },
   {
-   "field": "History",
+   "field": "Conflict",
    "n": 36,
-   "region": "South Asia",
-   "source": "New Kerala",
-   "text": "US team searches Kaziranga for a WWII aircraft"
+   "region": "West Africa",
+   "source": "Reuters",
+   "text": "30 killed in Plateau State attacks, Nigeria"
   },
   {
    "field": "Politics",
    "n": 37,
-   "region": "South Asia",
-   "source": "New Kerala",
-   "text": "Pawan Singh backs Women's Reservation Bill in Bihar"
+   "region": "Europe",
+   "source": "Politico",
+   "text": "Mélenchon takes on Lisnard as French race heats up"
   },
   {
    "field": "Politics",
@@ -176,11 +176,11 @@
    "text": "Eisenkot readies an emergency government if talks fail"
   },
   {
-   "field": "Defence",
+   "field": "Humanitarian",
    "n": 39,
-   "region": "Europe",
-   "source": "New Kerala",
-   "text": "Zelenskyy names Sukharevskyi Ukraine's Marine Corps chief"
+   "region": "Middle East",
+   "source": "TRT",
+   "text": "Gaza braces for new storm; 220,000 hit before"
   },
   {
    "field": "Football",
@@ -190,53 +190,53 @@
    "text": "Barcelona chase an eighth straight win at Celta Vigo"
   },
   {
-   "field": "Politics",
+   "field": "Migration",
    "n": 41,
-   "region": "South Asia",
-   "source": "New Kerala",
-   "text": "Rajya Sabha asks states to ratify the 132nd Amendment Bill"
+   "region": "North Africa",
+   "source": "Reuters",
+   "text": "23 migrants die as boat capsizes off Tunisia"
   },
   {
-   "field": "Health",
+   "field": "Defence",
    "n": 42,
-   "region": "South Asia",
-   "source": "New Kerala",
-   "text": "Delhi issues 2,892 challans in a tobacco-control drive"
+   "region": "Middle East",
+   "source": "CNN",
+   "text": "US probes whether friendly fire downed F-16"
   },
   {
-   "field": "Culture",
+   "field": "Defence",
    "n": 43,
-   "region": "South Asia",
-   "source": "New Kerala",
-   "text": "Puducherry's Mission Street turns Christmassy"
+   "region": "East Asia",
+   "source": "Reuters",
+   "text": "China tested satellite missile intercept"
   },
   {
-   "field": "Culture",
+   "field": "Diplomacy",
    "n": 44,
-   "region": "South Asia",
-   "source": "New Kerala",
-   "text": "Salman Khan backs the Women's Reservation Bill"
+   "region": "North America",
+   "source": "TASS",
+   "text": "CIA chief: US needs no peace deal with Iran"
   },
   {
-   "field": "Film",
+   "field": "Diplomacy",
    "n": 45,
-   "region": "Asia",
-   "source": "New Kerala",
-   "text": "Raakh, Family Man 3, 120 Bahadur win academy awards"
+   "region": "Europe",
+   "source": "AFP",
+   "text": "EU and NATO allies urge Russia to open peace talks"
   },
   {
-   "field": "Film",
+   "field": "Society",
    "n": 46,
-   "region": "South Asia",
-   "source": "New Kerala",
-   "text": "Kajal Aggarwal's Dada character is revealed"
+   "region": "North America",
+   "source": "Al Jazeera",
+   "text": "New Yorkers march for chef killed in subway attack"
   },
   {
-   "field": "Culture",
+   "field": "Politics",
    "n": 47,
-   "region": "South Asia",
-   "source": "New Kerala",
-   "text": "Taranjit Singh Sandhu opens the ICCR Festival in Delhi"
+   "region": "North America",
+   "source": "White House",
+   "text": "Trump renames San Bernardino forest for John Wayne"
   },
   {
    "field": "Football",
@@ -381,42 +381,42 @@
   }
  ],
  "date": "Sunday 6 December 2026",
- "datecheck": "Not Sunday news, so left out: Fri Dec 4 — Trump–Xi–Putin trilateral summit in Shenzhen · Fujian tunnel fire kills 26. Sat Dec 5 — Hasan executed at Fort Hood · Chelsea 3–0 Liverpool · Hadjar's first F1 pole · Bitcoin under $41,000 · Waltz named press secretary. Nov 19 — ICJ: Myanmar committed genocide against the Rohingya.",
+ "datecheck": "Not Sunday news, so left out: Fri Dec 4 — Trump–Xi–Putin Shenzhen summit · Fujian tunnel fire kills 26. Sat Dec 5 — Reko Diq siege ends, 8 hostages dead, 7 gunmen killed · missiles hit Kyiv, 2 killed · Hasan executed · Chelsea 3–0 Liverpool · Hadjar's first pole · Waltz named press secretary. Nov 19 — ICJ: Myanmar guilty of Rohingya genocide.",
  "daynote": "DAY 340 OF 2026 · WEEK 49",
  "lead": {
-  "body": "Pakistani forces end the siege at Barrick's copper-gold mining camp. An Australian, two South Africans and five Pakistanis are dead; more than 950 staff are brought to safety.",
+  "body": "Ukrainian missiles and drones strike the sanctioned Redkino Experimental Plant overnight, setting off at least 10 explosions at the site that makes cruise-missile fuel.",
   "chart": [
    {
-    "label": "Hostages killed",
-    "note": "1 Australian · 2 South African · 5 Pakistani",
-    "value": 8
+    "label": "Explosions reported",
+    "note": "monitoring channels count 10+",
+    "value": 10
    },
    {
-    "label": "Gunmen killed",
-    "note": "all attackers dead, 1 soldier killed",
-    "value": 7
+    "label": "Cruise-missile types fuelled",
+    "note": "Kh-55 and Kh-101",
+    "value": 2
    },
    {
-    "label": "Staff rescued",
-    "note": "more than 950 brought to safety",
-    "value": 950
+    "label": "Strikes on the site in 2026",
+    "note": "9 October and 6 December",
+    "value": 2
    }
   ],
   "field": "Conflict",
-  "headline": "Reko Diq siege ends: 8 hostages dead, all 7 gunmen killed",
-  "kicker": "SOUTH ASIA · Balochistan, Pakistan",
+  "headline": "Ukraine hits Russian missile-fuel plant in overnight raid",
+  "kicker": "EUROPE · Redkino, Tver Oblast, Russia",
   "n": 1,
-  "region": "South Asia",
-  "source": "Sun 6 Dec · TBS / CNN / Reuters",
-  "tag": "CONFIRMED",
-  "why": "The attack shakes confidence in investing in Balochistan."
+  "region": "Europe",
+  "source": "Sun 6 Dec · Kyiv Independent / monitoring channels",
+  "tag": "REPORTED",
+  "why": "The raid extends Kyiv's campaign against the fuel behind Russia's cruise-missile strikes."
  },
  "map_note": "pins = story numbers",
  "map_pins": [
   {
-   "label": "Balochistan",
-   "lat": 29.0,
-   "lon": 62.5,
+   "label": "Redkino",
+   "lat": 56.6,
+   "lon": 36.3,
    "n": 1
   },
   {
@@ -495,8 +495,8 @@
  "map_title": "WHERE IT HAPPENED",
  "stats": [
   [
-   "8",
-   "hostages dead at Reko Diq"
+   "10+",
+   "explosions at Redkino"
   ],
   [
    "36,000",
@@ -511,7 +511,7 @@
    "UPPSC candidates"
   ]
  ],
- "subhead": "Reko Diq siege ends, 8 hostages dead · Gambia counts votes · Israel talks hit deadline",
+ "subhead": "Ukraine hits Russian missile-fuel plant · Gambia counts votes · Israel talks hit deadline",
  "title": "THE SUNDAY GAZETTE",
  "utc": [
   [

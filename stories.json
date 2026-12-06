@@ -1,0 +1,546 @@
+{
+ "also": [
+  {
+   "field": "Football",
+   "n": 14,
+   "region": "East Asia",
+   "source": "Betimate",
+   "text": "Jeonbuk host Incheon in K League 1, 05:00 UTC"
+  },
+  {
+   "field": "Football",
+   "n": 15,
+   "region": "Europe",
+   "source": "TikTik",
+   "text": "AC Milan face Parma at San Siro in Serie A"
+  },
+  {
+   "field": "Retail",
+   "n": 16,
+   "region": "Europe",
+   "source": "Nakordoni",
+   "text": "Poland opens shops for first pre-Christmas trading Sunday"
+  },
+  {
+   "field": "Observance",
+   "n": 17,
+   "region": "Europe",
+   "source": "Calendar",
+   "text": "Finland marks its 109th Independence Day"
+  },
+  {
+   "field": "Observance",
+   "n": 18,
+   "region": "Europe",
+   "source": "Calendar",
+   "text": "Spain marks Constitution Day, 48 years on"
+  },
+  {
+   "field": "Observance",
+   "n": 19,
+   "region": "Europe",
+   "source": "Calendar",
+   "text": "St Nicholas Day observed across Europe"
+  },
+  {
+   "field": "Observance",
+   "n": 20,
+   "region": "World",
+   "source": "Calendar",
+   "text": "Second Sunday of Advent falls today"
+  },
+  {
+   "field": "Aviation",
+   "n": 21,
+   "region": "Oceania",
+   "source": "CASA",
+   "text": "Bondi airspace curbs run 15:00–22:30 AEDT, drones grounded"
+  },
+  {
+   "field": "Music",
+   "n": 22,
+   "region": "Oceania",
+   "source": "BASE-CAST",
+   "text": "Don West and Jordan Rakei close FORMA in Sydney"
+  },
+  {
+   "field": "Diplomacy",
+   "n": 23,
+   "region": "South Asia",
+   "source": "Jagran",
+   "text": "India and Angola sign seven MoUs after joint talks"
+  },
+  {
+   "field": "Trade",
+   "n": 24,
+   "region": "Southeast Asia",
+   "source": "Jagran",
+   "text": "Indonesia pitches $194bn pipeline at New Asia Forum"
+  },
+  {
+   "field": "Governance",
+   "n": 25,
+   "region": "South Asia",
+   "source": "Jagran",
+   "text": "India ranks 52nd in a new governance index"
+  },
+  {
+   "field": "Civil service",
+   "n": 26,
+   "region": "South Asia",
+   "source": "Jagran",
+   "text": "UP Police SI registrations open for 1,668 posts"
+  },
+  {
+   "field": "Education",
+   "n": 27,
+   "region": "South Asia",
+   "source": "Jagran",
+   "text": "Education Ministry launches Exam Prep Karo portal"
+  },
+  {
+   "field": "Shooting",
+   "n": 28,
+   "region": "South Asia",
+   "source": "Jagran",
+   "text": "Akhil Sheoran wins National Shooting C'ship gold in Pune"
+  },
+  {
+   "field": "Aviation",
+   "n": 29,
+   "region": "South Asia",
+   "source": "New Kerala",
+   "text": "SpiceJet halts scheduled flights till Dec 10"
+  },
+  {
+   "field": "Economy",
+   "n": 30,
+   "region": "South Asia",
+   "source": "New Kerala",
+   "text": "India's forex reserves hit $699.39bn, up $13.16bn on year"
+  },
+  {
+   "field": "Markets",
+   "n": 31,
+   "region": "South Asia",
+   "source": "New Kerala",
+   "text": "SBI Research sees the rupee firming below Rs 92 per dollar"
+  },
+  {
+   "field": "Banking",
+   "n": 32,
+   "region": "South Asia",
+   "source": "New Kerala",
+   "text": "BofA sees RBI's terminal repo rate at 6.5% by April 2027"
+  },
+  {
+   "field": "Economy",
+   "n": 33,
+   "region": "South Asia",
+   "source": "New Kerala",
+   "text": "RBI survey: rural consumer confidence rises to 114.8"
+  },
+  {
+   "field": "Shooting",
+   "n": 34,
+   "region": "South Asia",
+   "source": "New Kerala",
+   "text": "Suruchi Inder Singh takes bronze in 10m air pistol, ISSF final"
+  },
+  {
+   "field": "Cricket",
+   "n": 35,
+   "region": "Southern Africa",
+   "source": "New Kerala",
+   "text": "Stubbs hits 136, a Proteas record for a No. 6 in ODIs"
+  },
+  {
+   "field": "History",
+   "n": 36,
+   "region": "South Asia",
+   "source": "New Kerala",
+   "text": "US team searches Kaziranga for a WWII aircraft"
+  },
+  {
+   "field": "Politics",
+   "n": 37,
+   "region": "South Asia",
+   "source": "New Kerala",
+   "text": "Pawan Singh backs Women's Reservation Bill in Bihar"
+  },
+  {
+   "field": "Politics",
+   "n": 38,
+   "region": "Middle East",
+   "source": "New Kerala",
+   "text": "Eisenkot readies an emergency government if talks fail"
+  },
+  {
+   "field": "Defence",
+   "n": 39,
+   "region": "Europe",
+   "source": "New Kerala",
+   "text": "Zelenskyy names Sukharevskyi Ukraine's Marine Corps chief"
+  },
+  {
+   "field": "Football",
+   "n": 40,
+   "region": "Europe",
+   "source": "New Kerala",
+   "text": "Barcelona chase an eighth straight win at Celta Vigo"
+  },
+  {
+   "field": "Politics",
+   "n": 41,
+   "region": "South Asia",
+   "source": "New Kerala",
+   "text": "Rajya Sabha asks states to ratify the 132nd Amendment Bill"
+  },
+  {
+   "field": "Health",
+   "n": 42,
+   "region": "South Asia",
+   "source": "New Kerala",
+   "text": "Delhi issues 2,892 challans in a tobacco-control drive"
+  },
+  {
+   "field": "Culture",
+   "n": 43,
+   "region": "South Asia",
+   "source": "New Kerala",
+   "text": "Puducherry's Mission Street turns Christmassy"
+  },
+  {
+   "field": "Culture",
+   "n": 44,
+   "region": "South Asia",
+   "source": "New Kerala",
+   "text": "Salman Khan backs the Women's Reservation Bill"
+  },
+  {
+   "field": "Film",
+   "n": 45,
+   "region": "Asia",
+   "source": "New Kerala",
+   "text": "Raakh, Family Man 3, 120 Bahadur win academy awards"
+  },
+  {
+   "field": "Film",
+   "n": 46,
+   "region": "South Asia",
+   "source": "New Kerala",
+   "text": "Kajal Aggarwal's Dada character is revealed"
+  },
+  {
+   "field": "Culture",
+   "n": 47,
+   "region": "South Asia",
+   "source": "New Kerala",
+   "text": "Taranjit Singh Sandhu opens the ICCR Festival in Delhi"
+  },
+  {
+   "field": "Football",
+   "n": 48,
+   "region": "North Africa",
+   "source": "Betimate",
+   "text": "JS Kabylie host ES Ben Aknoun in Algeria"
+  }
+ ],
+ "cards": [
+  {
+   "field": "Election",
+   "headline": "Gambia counts votes; result due tonight",
+   "kicker": "WEST AFRICA · Banjul, Gambia",
+   "n": 2,
+   "region": "West Africa",
+   "scene": "ballot",
+   "source": "Sun 6 Dec · Reuters / AP",
+   "summary": "Barrow seeks a third term; 1.15m registered to vote.",
+   "tag": "REPORTED"
+  },
+  {
+   "field": "Diplomacy",
+   "headline": "Netanyahu–Eisenkot talks resume as deadline hits",
+   "kicker": "MIDDLE EAST · Herzliya, Israel",
+   "n": 3,
+   "region": "Middle East",
+   "scene": "meeting",
+   "source": "Sun 6 Dec · Channel 14 / AP",
+   "summary": "Delegations meet at 13:00; mandate expires today.",
+   "tag": "REPORTED"
+  },
+  {
+   "field": "Motorsport",
+   "headline": "Season finale today as Hadjar starts from pole",
+   "kicker": "MIDDLE EAST · Abu Dhabi, UAE",
+   "n": 4,
+   "region": "Middle East",
+   "scene": "racecar",
+   "source": "Sun 6 Dec · Reuters",
+   "summary": "The rookie leads Antonelli; race starts 17:00 local.",
+   "tag": "CONFIRMED"
+  },
+  {
+   "field": "Football",
+   "headline": "Derby day: Tottenham host Arsenal at 16:30",
+   "kicker": "EUROPE · London, England",
+   "n": 5,
+   "region": "Europe",
+   "scene": "stadium",
+   "source": "Sun 6 Dec · Premier League",
+   "summary": "Newcastle face Sunderland; Everton meet Fulham too.",
+   "tag": "OFFICIAL"
+  },
+  {
+   "field": "Commemoration",
+   "headline": "‘We Are One’ concert marks a year since Bondi",
+   "kicker": "OCEANIA · Sydney, Australia",
+   "n": 6,
+   "region": "Oceania",
+   "scene": "concert",
+   "source": "Sun 6 Dec · Channel 7",
+   "summary": "PM Albanese attends the 19:00 tribute at the beach.",
+   "tag": "CONFIRMED"
+  },
+  {
+   "field": "American football",
+   "headline": "NFL Sunday: 12 games, Bills at Patriots",
+   "kicker": "NORTH AMERICA · United States",
+   "n": 7,
+   "region": "North America",
+   "scene": "football",
+   "source": "Sun 6 Dec · NFL",
+   "summary": "Week 14 ends with Texans at Steelers at night.",
+   "tag": "OFFICIAL"
+  },
+  {
+   "field": "Chess",
+   "headline": "Gukesh faces must-win Game 10 today",
+   "kicker": "WORLD · Geneva, Switzerland",
+   "n": 8,
+   "region": "World",
+   "scene": "chess",
+   "source": "Sun 6 Dec · The Hindu",
+   "summary": "Sindarov leads 5.5–3.5 after a 41-move Game 9 draw.",
+   "tag": "CONFIRMED"
+  },
+  {
+   "field": "Politics",
+   "headline": "Modi attends police chiefs' conference",
+   "kicker": "SOUTH ASIA · Tirupati, India",
+   "n": 9,
+   "region": "South Asia",
+   "scene": "conference",
+   "source": "Sun 6 Dec · Jagran",
+   "summary": "The PM joins the 61st DGP and IGP conference.",
+   "tag": "OFFICIAL"
+  },
+  {
+   "field": "Civil service",
+   "headline": "8.79 lakh sit the UP civil service prelims",
+   "kicker": "SOUTH ASIA · Uttar Pradesh, India",
+   "n": 10,
+   "region": "South Asia",
+   "scene": "exam",
+   "source": "Sun 6 Dec · New Kerala",
+   "summary": "Candidates take the UPPSC PCS prelims today.",
+   "tag": "OFFICIAL"
+  },
+  {
+   "field": "Cricket",
+   "headline": "Andhra chase a maiden SMAT title today",
+   "kicker": "SOUTH ASIA · India · Cricket",
+   "n": 11,
+   "region": "South Asia",
+   "scene": "cricket",
+   "source": "Sun 6 Dec · Jagran",
+   "summary": "First-time finalists meet Baroda in the decider.",
+   "tag": "CONFIRMED"
+  },
+  {
+   "field": "Observance",
+   "headline": "India marks 71st Mahaparinirwan Diwas",
+   "kicker": "SOUTH ASIA · New Delhi, India",
+   "n": 12,
+   "region": "South Asia",
+   "scene": "memorial",
+   "source": "Sun 6 Dec · New Kerala",
+   "summary": "Tributes mark the anniversary of Ambedkar's death.",
+   "tag": "OFFICIAL"
+  },
+  {
+   "field": "Athletics",
+   "headline": "36,000 run a sold-out Valencia Marathon",
+   "kicker": "EUROPE · Valencia, Spain",
+   "n": 13,
+   "region": "Europe",
+   "scene": "marathon",
+   "source": "Sun 6 Dec · Visit Valencia",
+   "summary": "The race starts at 08:15 from the Arts and Sciences.",
+   "tag": "OFFICIAL"
+  }
+ ],
+ "date": "Sunday 6 December 2026",
+ "datecheck": "Not Sunday news, so left out: Fri Dec 4 — Trump–Xi–Putin trilateral summit in Shenzhen · Fujian tunnel fire kills 26. Sat Dec 5 — Hasan executed at Fort Hood · Chelsea 3–0 Liverpool · Hadjar's first F1 pole · Bitcoin under $41,000 · Waltz named press secretary. Nov 19 — ICJ: Myanmar committed genocide against the Rohingya.",
+ "daynote": "DAY 340 OF 2026 · WEEK 49",
+ "lead": {
+  "body": "Pakistani forces end the siege at Barrick's copper-gold mining camp. An Australian, two South Africans and five Pakistanis are dead; more than 950 staff are brought to safety.",
+  "chart": [
+   {
+    "label": "Hostages killed",
+    "note": "1 Australian · 2 South African · 5 Pakistani",
+    "value": 8
+   },
+   {
+    "label": "Gunmen killed",
+    "note": "all attackers dead, 1 soldier killed",
+    "value": 7
+   },
+   {
+    "label": "Staff rescued",
+    "note": "more than 950 brought to safety",
+    "value": 950
+   }
+  ],
+  "field": "Conflict",
+  "headline": "Reko Diq siege ends: 8 hostages dead, all 7 gunmen killed",
+  "kicker": "SOUTH ASIA · Balochistan, Pakistan",
+  "n": 1,
+  "region": "South Asia",
+  "source": "Sun 6 Dec · TBS / CNN / Reuters",
+  "tag": "CONFIRMED",
+  "why": "The attack shakes confidence in investing in Balochistan."
+ },
+ "map_note": "pins = story numbers",
+ "map_pins": [
+  {
+   "label": "Balochistan",
+   "lat": 29.0,
+   "lon": 62.5,
+   "n": 1
+  },
+  {
+   "label": "Banjul",
+   "lat": 13.5,
+   "lon": -16.6,
+   "n": 2
+  },
+  {
+   "label": "Herzliya",
+   "lat": 32.2,
+   "lon": 34.8,
+   "n": 3
+  },
+  {
+   "label": "Abu Dhabi",
+   "lat": 24.5,
+   "lon": 54.4,
+   "n": 4
+  },
+  {
+   "label": "London",
+   "lat": 51.5,
+   "lon": -0.1,
+   "n": 5
+  },
+  {
+   "label": "Sydney",
+   "lat": -33.9,
+   "lon": 151.2,
+   "n": 6
+  },
+  {
+   "label": "United States",
+   "lat": 40.7,
+   "lon": -74.0,
+   "n": 7
+  },
+  {
+   "label": "Geneva",
+   "lat": 46.2,
+   "lon": 6.1,
+   "n": 8
+  },
+  {
+   "label": "Tirupati",
+   "lat": 13.6,
+   "lon": 79.4,
+   "n": 9
+  },
+  {
+   "label": "Uttar Pradesh",
+   "lat": 26.8,
+   "lon": 81.0,
+   "n": 10
+  },
+  {
+   "label": "New Delhi",
+   "lat": 28.6,
+   "lon": 77.2,
+   "n": 11
+  },
+  {
+   "label": "Valencia",
+   "lat": 39.5,
+   "lon": -0.4,
+   "n": 12
+  },
+  {
+   "label": "Jeonju",
+   "lat": 35.8,
+   "lon": 127.1,
+   "n": 13
+  }
+ ],
+ "map_title": "WHERE IT HAPPENED",
+ "stats": [
+  [
+   "8",
+   "hostages dead at Reko Diq"
+  ],
+  [
+   "36,000",
+   "runners in Valencia"
+  ],
+  [
+   "12",
+   "NFL games today"
+  ],
+  [
+   "8.79 lakh",
+   "UPPSC candidates"
+  ]
+ ],
+ "subhead": "Reko Diq siege ends, 8 hostages dead · Gambia counts votes · Israel talks hit deadline",
+ "title": "THE SUNDAY GAZETTE",
+ "utc": [
+  [
+   "07:15",
+   "Valencia Marathon"
+  ],
+  [
+   "08:00",
+   "Bondi concert"
+  ],
+  [
+   "11:00",
+   "Israel talks"
+  ],
+  [
+   "13:00",
+   "Abu Dhabi GP"
+  ],
+  [
+   "14:00",
+   "Prem League"
+  ],
+  [
+   "16:30",
+   "N London derby"
+  ],
+  [
+   "18:00",
+   "NFL slate"
+  ]
+ ]
+}
